@@ -1,5 +1,8 @@
 # 30-day-Frontend_Challenge
 My Day 8 Challenge.
+
+#My Day 2[contact.html](https://github.com/user-attachments/files/36455786/contact.html)
+
 [Day 2- My Favorite Things.htm](https://github.com/user-attachments/files/36314735/Day.2-.My.Favorite.Things.htm)
 
 #My Day 3
@@ -9,7 +12,8 @@ My Day 8 Challenge.
 
 #My Day 4
 [Multimedia.htm](https://github.com/user-attachments/files/36314838/Multimedia.htm)
-[lnplusmusic-background-music-628850.mp3](https://github.com/user-attachments/files/36314919/lnplusmusic-background-music-628850.mp3)
+[lnplusmusic-background-music-628850.mp3](https://github.com/user-attachments/files/36314919/lnplusmusic-background-music-628
+850.mp3)
 [sub_clair-cinematic-tension-644100.mp3](https://github.com/user-attachments/files/36314914/sub_clair-cinematic-tension-644100.mp3)
 https://github.com/user-attachments/assets/97441942-f218-41bc-bba6-504396bd8c93
 
@@ -21,6 +25,22 @@ https://github.com/user-attachments/assets/97441942-f218-41bc-bba6-504396bd8c93
 
 #My Day 7
 [Day 7- Semantic.html](https://github.com/user-attachments/files/36314954/Day.7-.Semantic.html)
+
+#My Day 9
+[index.html](https://github.com/user-attachments/files/36456305/index.html)
+[education.html](https://github.com/user-attachments/files/36456325/education.html)
+[contact.html](https://github.com/user-attachments/files/36456326/contact.html)
+
+#My Day 10
+[index.html](https://github.com/user-attachments/files/36462376/index.html)
+[contact.html](https://github.com/user-attachments/files/36462424/contact.html)
+[education.html](https://github.com/user-attachments/files/36462436/education.html)
+
+#Addition
+[styles.css](https://github.com/user-attachments/files/36462715/styles.css)
+
+
+
 
 
 
