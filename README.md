@@ -1,7 +1,7 @@
 # 30-day-Frontend_Challenge
 My Day 8 Challenge.
 
-#My Day 2[contact.html](https://github.com/user-attachments/files/36455786/contact.html)
+#My Day 2
 
 [Day 2- My Favorite Things.htm](https://github.com/user-attachments/files/36314735/Day.2-.My.Favorite.Things.htm)
 
