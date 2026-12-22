@@ -51,6 +51,16 @@ https://github.com/user-attachments/assets/97441942-f218-41bc-bba6-504396bd8c93
 #Addition
 [style.css](https://github.com/user-attachments/files/36541645/style.css)
 
+#My Day 13
+[index.htm](https://github.com/user-attachments/files/36712634/index.htm)
+[stlye.css](https://github.com/user-attachments/files/36712652/stlye.css)
+
+#My Day 14
+[index.html](https://github.com/user-attachments/files/36712670/index.html)
+[sltye.css](https://github.com/user-attachments/files/36712683/sltye.css)
+
+
+
 
 
 
