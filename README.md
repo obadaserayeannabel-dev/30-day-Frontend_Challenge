@@ -1,8 +1,7 @@
-[style.css](https://github.com/user-attachments/files/36541631/style.css)[index.html](https://github.com/user-attachments/files/36541509/index.html)# 30-day-Frontend_Challenge
+[index.html](https://github.com/user-attachments/files/36723880/index.html)# 30-day-Frontend_Challenge
 My Day 8 Challenge.
 
 #My Day 2
-
 [Day 2- My Favorite Things.htm](https://github.com/user-attachments/files/36314735/Day.2-.My.Favorite.Things.htm)
 
 #My Day 3
@@ -12,10 +11,6 @@ My Day 8 Challenge.
 
 #My Day 4
 [Multimedia.htm](https://github.com/user-attachments/files/36314838/Multimedia.htm)
-[lnplusmusic-background-music-628850.mp3](https://github.com/user-attachments/files/36314919/lnplusmusic-background-music-628
-850.mp3)
-[sub_clair-cinematic-tension-644100.mp3](https://github.com/user-attachments/files/36314914/sub_clair-cinematic-tension-644100.mp3)
-https://github.com/user-attachments/assets/97441942-f218-41bc-bba6-504396bd8c93
 
 #My Day 5
 [Day 5- Tables.htm](https://github.com/user-attachments/files/36314955/Day.5-.Tables.htm)
@@ -59,11 +54,13 @@ https://github.com/user-attachments/assets/97441942-f218-41bc-bba6-504396bd8c93
 [index.html](https://github.com/user-attachments/files/36712670/index.html)
 [sltye.css](https://github.com/user-attachments/files/36712683/sltye.css)
 
+#My Day 15
+[index.htm](https://github.com/user-attachments/files/36723852/index.htm)
+[sltyes.css](https://github.com/user-attachments/files/36723862/sltyes.css)
 
-
-
-
-
+#My Day 16
+[index.html](https://github.com/user-attachments/files/36723906/index.html)
+[style.css](https://github.com/user-attachments/files/36723913/style.css)
 
 
 
