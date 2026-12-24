@@ -68,5 +68,17 @@ My Day 8 Challenge.
 #Addition
 [style.css](https://github.com/user-attachments/files/36756871/style.css)
 
+#My Day 18
+[Curriculum vitae(CV).htm](https://github.com/user-attachments/files/36822022/Curriculum.vitae.CV.htm)
+
+#Addition
+[stlye.css](https://github.com/user-attachments/files/36822026/stlye.css)
+
+
+
+
+
+
+
 
 
