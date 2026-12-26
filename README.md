@@ -75,12 +75,16 @@ My Day 8 Challenge.
 [stlye.css](https://github.com/user-attachments/files/36822026/stlye.css)
 
 #My Day 19
-[Home.htm](https://github.com/user-attachments/files/36874898/Home.htm)
-[Contact.html](https://github.com/user-attachments/files/36874931/Contact.html)
-[menu.html](https://github.com/user-attachments/files/36874937/menu.html)
+[Home.htm](https://github.com/user-attachments/files/36876158/Home.htm)
+[Contact.html](https://github.com/user-attachments/files/36876189/Contact.html)
+[menu.html](https://github.com/user-attachments/files/36876265/menu.html)
 
 #Addition
-[Styles.css](https://github.com/user-attachments/files/36875088/Styles.css)
+[Styles.css](https://github.com/user-attachments/files/36876277/Styles.css)
+
+
+
+
 
 
 
