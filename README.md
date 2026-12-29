@@ -82,8 +82,25 @@ My Day 8 Challenge.
 #Addition
 [Styles.css](https://github.com/user-attachments/files/36876277/Styles.css)
 
+#My Day 20
+[index.html](https://github.com/user-attachments/files/36964492/index.html)
+[script.js](https://github.com/user-attachments/files/36964494/script.js)
 
+#My Day 21
+#When I follow the script:
+[index.html](https://github.com/user-attachments/files/36964523/index.html)
+[scrip.js](https://github.com/user-attachments/files/36964565/scrip.js)
+#Doing it my way:
+[script.js](https://github.com/user-attachments/files/36964616/script.js)
+[index.htm](https://github.com/user-attachments/files/36964627/index.htm)
 
+#My Day 22
+[index.htm](https://github.com/user-attachments/files/36964647/index.htm)
+[script.js](https://github.com/user-attachments/files/36964662/script.js)
+
+#MY Day 23
+[index.html](https://github.com/user-attachments/files/36964668/index.html)
+[script.js](https://github.com/user-attachments/files/36964674/script.js)
 
 
 
