@@ -98,9 +98,30 @@ My Day 8 Challenge.
 [index.htm](https://github.com/user-attachments/files/36964647/index.htm)
 [script.js](https://github.com/user-attachments/files/36964662/script.js)
 
-#MY Day 23
+#My Day 23
 [index.html](https://github.com/user-attachments/files/36964668/index.html)
 [script.js](https://github.com/user-attachments/files/36964674/script.js)
+
+#My Day 24
+[index.html](https://github.com/user-attachments/files/37085370/index.html)
+[script.js](https://github.com/user-attachments/files/37085373/script.js)
+
+#My Day 25
+[index.html](https://github.com/user-attachments/files/37085378/index.html)
+[script.js](https://github.com/user-attachments/files/37085387/script.js)
+
+#My Day 26
+[secindex.htm](https://github.com/user-attachments/files/37085486/secindex.htm)
+
+
+
+
+
+
+
+
+
+
 
 
 
